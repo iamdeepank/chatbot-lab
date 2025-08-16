@@ -1,0 +1,9 @@
+[project]
+name = "ai-agent-llm"
+version = "0.1.0"
+description = "LangChain Chat History Management."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-groq>=0.3.7",
+]
